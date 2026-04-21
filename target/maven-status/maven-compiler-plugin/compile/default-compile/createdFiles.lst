@@ -1,0 +1,16 @@
+com\lumina\VerilogGenerator.class
+com\lumina\Main$3.class
+com\lumina\ToolMode.class
+com\lumina\GateNode.class
+com\lumina\WireConnection.class
+com\lumina\KMapGenerator$KMapResult.class
+com\lumina\PinType.class
+com\lumina\LogicalGate.class
+com\lumina\Main$2.class
+com\lumina\Main.class
+com\lumina\KMapGenerator.class
+com\lumina\Main$1.class
+com\lumina\KMapGenerator$Group.class
+com\lumina\TestbenchGenerator.class
+com\lumina\TruthTableGenerator.class
+com\lumina\Main$CircuitSnapshot.class
